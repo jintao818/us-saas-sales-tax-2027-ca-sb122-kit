@@ -1,8 +1,27 @@
 # 2027 US SaaS Sales Tax, Economic Nexus & CA SB 122 Seat Apportionment Kit
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![MCP Server](https://img.shields.io/badge/MCP-Streamable%20HTTP-blue.svg)](https://apify.com/jintao/us-saas-sales-tax-nexus-mcp)
+[![Apify Store](https://img.shields.io/badge/Apify%20Store-Try%20Pre--Filled%20Demo-00A88F.svg)](https://apify.com/jintao/us-saas-sales-tax-nexus-mcp)
+[![Jurisdictions](https://img.shields.io/badge/US%20Jurisdictions-All%2051%20(50%20States%20%2B%20DC)-purple.svg)](data/us_saas_sales_tax_2027_summary.csv)
+[![Pricing](https://img.shields.io/badge/Pricing-%240.005%E2%80%93%240.015%2Fcall%20PPE-orange.svg)](https://apify.com/jintao/us-saas-sales-tax-nexus-mcp)
+
 Open-source quick-reference matrix & sample CSV templates covering **all 51 US jurisdictions (50 states + DC)** heading into 2027—including **California SB 122** (up to `10.25%` Los Angeles / `8.625%` San Francisco), **Colorado home-rule cities**, **Texas 80% taxable base**, **Illinois Chicago 11% PPLT**, **Maryland 3% HB 352**, and **NOMAD 0% states** (`DE`, `MT`, `NH`, `OR`).
 
+> **1-Click Pre-Filled Cloud Tryout (Zero Setup):** Open **[US SaaS Sales Tax Nexus MCP on Apify Store](https://apify.com/jintao/us-saas-sales-tax-nexus-mcp)** and click **Start** to run a live pre-filled CA SB 122 seat-apportionment & 51-state nexus audit in ~3 seconds. Pay-Per-Event only (`$0.005–$0.015/call`, zero monthly subscription).
+
 > **Disclaimer:** Informational tax-estimation and nexus-screening reference only; not formal legal or CPA advice.
+
+## Free Local Starter Kit vs. Hosted Apify Cloud MCP (Pricing & Capabilities)
+
+| Capability | Free Open-Source Kit (This Repo) | Hosted Apify Cloud MCP (Pay-Per-Event) |
+| :--- | :---: | :---: |
+| **51-Jurisdiction Reference Summary CSV** | Included (MIT) | Included + Full Local Rate & Statutory Logic |
+| **Multi-State Seat Apportionment (CA SB 122 / TX 80% / Chicago 11%)** | Manual Lookup | **Automated (`$0.01/run`)** |
+| **Economic Nexus Threshold Screening (`SALES_ONLY` / `OR` / `AND`)** | Static Table | **Automated (`$0.005/lookup`)** |
+| **Full SaaS Subscription Stack CSV Tax Audit** | Sample CSV Only | **Automated (`$0.015/audit`)** |
+| **Cursor / Claude Desktop / n8n Remote `/mcp`** | — | **Instant Standby Streamable HTTP `/mcp`** |
+| **Monthly Subscription / Seat Fee** | `$0` | **`$0/mo` (Strict Pay-Per-Event; invalid inputs never charged)** |
 
 ## Live Cloud MCP Server (Cursor, Claude Desktop & n8n · Pay-Per-Event)
 
@@ -27,6 +46,31 @@ Run automated multi-state seat apportionment, economic nexus threshold alerts (`
 }
 ```
 
+### Connect in Claude Desktop (`claude_desktop_config.json`)
+
+```json
+{
+  "mcpServers": {
+    "us-saas-sales-tax-nexus": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://jintao--us-saas-sales-tax-nexus-mcp.apify.actor/mcp",
+        "--header",
+        "Authorization: Bearer <YOUR_APIFY_TOKEN>"
+      ]
+    }
+  }
+}
+```
+
+### Connect in n8n (`MCP Client Tool` Node)
+
+- **Endpoint:** `https://jintao--us-saas-sales-tax-nexus-mcp.apify.actor/mcp`
+- **Auth:** Header `Authorization: Bearer <YOUR_APIFY_TOKEN>`
+- **Exposed Tools:** `check_us_saas_nexus_and_taxability`, `calculate_saas_seat_apportionment`, `audit_saas_stack_tax_exposure`
+
 ## High-Watch 2026–2027 Jurisdictions (`6` States)
 
 | State | B2B SaaS Taxability | Base / Max Combined Rate | Economic Nexus | Official DOR |
@@ -42,10 +86,12 @@ Run automated multi-state seat apportionment, economic nexus threshold alerts (`
 
 Full machine-readable summary CSV (`51` rows including `5` zero-state-sales-tax NOMAD/AK jurisdictions) and a ready-to-run `sample_saas_stack.csv` are included in this repository.
 
-## Companion 2027 Ops & Compliance MCPs (Pay-Per-Event)
+## Companion 2026–2027 Tax, Bookkeeping & Ops MCP Suite (All Pay-Per-Event Active)
 
-- **2027 AI API & SaaS Sunset Auditor MCP** (`201` rules / `27` providers): [https://apify.com/jintao/api-sunset-2027-auditor-mcp](https://apify.com/jintao/api-sunset-2027-auditor-mcp)
-- **Website UX, Broken-Link & SEO Lead Audit MCP**: [https://apify.com/jintao/website-ux-lead-audit-mcp](https://apify.com/jintao/website-ux-lead-audit-mcp)
+- **Stripe & Shopify 2026 Form 1099-K & Payout Fee Reconciler MCP**: [Apify Store](https://apify.com/jintao/stripe-shopify-1099k-reconciler-mcp) | [MIT Starter Kit](https://github.com/jintao818/stripe-shopify-1099k-2026-kit)
+- **Etsy CSV & IRS Schedule C Reconciler MCP**: [Apify Store](https://apify.com/jintao/etsy-csv-schedule-c-reconciler-mcp) | [MIT Starter Kit](https://github.com/jintao818/etsy-schedule-c-2026-reconciler-kit)
+- **2027 AI API & SaaS Sunset Auditor MCP** (`201` rules / `27` providers): [Apify Store](https://apify.com/jintao/api-sunset-2027-auditor-mcp) | [MIT n8n Templates](https://github.com/jintao818/n8n-2027-api-sunset-auditor)
+- **Website UX, Broken-Link & SEO Lead Audit MCP**: [Apify Store](https://apify.com/jintao/website-ux-lead-audit-mcp)
 
 ## License
 
