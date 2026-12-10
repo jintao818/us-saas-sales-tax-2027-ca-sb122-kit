@@ -1,0 +1,52 @@
+state_code,state_name,saas_b2b_taxability,saas_b2c_taxability,state_base_rate_pct,max_local_combined_rate_pct,economic_nexus_sales_usd,economic_nexus_transactions,effective_2027_watch,official_source_url
+AL,Alabama,TAXABLE,TAXABLE,4.0,11.0,250000,,False,https://www.revenue.alabama.gov/sales-use/
+AK,Alaska,PARTIAL_LOCAL,PARTIAL_LOCAL,0.0,7.85,100000,,False,https://arsstc.org/
+AZ,Arizona,TAXABLE,TAXABLE,5.6,11.2,100000,,False,https://azdor.gov/transaction-privilege-tax-tpt
+AR,Arkansas,EXEMPT,EXEMPT,6.5,11.625,100000,200,False,https://www.dfa.arkansas.gov/excise-tax/sales-and-use-tax/
+CA,California,PENDING_2027_EXPANSION,PENDING_2027_EXPANSION,7.25,10.75,500000,,True,https://www.cdtfa.ca.gov/taxes-and-fees/sales-and-use-tax.htm
+CO,Colorado,PARTIAL_LOCAL,PARTIAL_LOCAL,2.9,11.2,100000,,True,https://tax.colorado.gov/sales-use-tax
+CT,Connecticut,TAXABLE_DISCOUNTED,TAXABLE,6.35,6.35,100000,200,False,https://portal.ct.gov/drs/sales-tax/sales-and-use-taxes
+DE,Delaware,EXEMPT,EXEMPT,0.0,0.0,,,False,https://revenue.delaware.gov/
+DC,District of Columbia,TAXABLE,TAXABLE,6.0,6.0,100000,200,False,https://otr.cfo.dc.gov/page/sales-and-use-taxes
+FL,Florida,EXEMPT,EXEMPT,6.0,8.0,100000,,False,https://floridarevenue.com/taxes/taxesfees/Pages/sales_tax.aspx
+GA,Georgia,EXEMPT,EXEMPT,4.0,9.0,100000,200,False,https://dor.georgia.gov/taxes/business-taxes/sales-use-tax
+HI,Hawaii,TAXABLE,TAXABLE,4.0,4.5,100000,200,False,https://tax.hawaii.gov/geninfo/get/
+ID,Idaho,EXEMPT,EXEMPT,6.0,9.0,100000,,False,https://tax.idaho.gov/taxes/sales-use/
+IL,Illinois,PARTIAL_LOCAL,PARTIAL_LOCAL,6.25,11.0,100000,,True,https://tax.illinois.gov/research/taxinformation/sales.html
+IN,Indiana,EXEMPT,EXEMPT,7.0,7.0,100000,,False,https://www.in.gov/dor/business-tax/sales-tax/
+IA,Iowa,EXEMPT,TAXABLE,6.0,7.0,100000,,False,https://revenue.iowa.gov/taxes/tax-guidance/sales-use-excise-tax
+KS,Kansas,EXEMPT,EXEMPT,6.5,10.75,100000,,False,https://www.ksrevenue.gov/businesssales.html
+KY,Kentucky,TAXABLE,TAXABLE,6.0,6.0,100000,200,False,https://revenue.ky.gov/Business/Sales-Use-Tax/Pages/default.aspx
+LA,Louisiana,EXEMPT,TAXABLE,5.0,12.0,100000,,True,https://revenue.louisiana.gov/SalesTax
+ME,Maine,EXEMPT,EXEMPT,5.5,5.5,100000,,False,https://www.maine.gov/revenue/taxes/sales-use-service-provider-tax
+MD,Maryland,TAXABLE_DISCOUNTED,TAXABLE_DISCOUNTED,6.0,6.0,100000,200,True,https://www.marylandtaxes.gov/business/sales-use/index.php
+MA,Massachusetts,TAXABLE,TAXABLE,6.25,6.25,100000,,False,https://www.mass.gov/orgs/massachusetts-department-of-revenue
+MI,Michigan,EXEMPT,EXEMPT,6.0,6.0,100000,200,False,https://www.michigan.gov/taxes/business-taxes/sales-use-tax
+MN,Minnesota,EXEMPT,EXEMPT,6.875,9.875,100000,200,False,https://www.revenue.state.mn.us/sales-and-use-tax
+MS,Mississippi,TAXABLE,TAXABLE,7.0,8.0,250000,,False,https://www.dor.ms.gov/business/sales-use-tax
+MO,Missouri,EXEMPT,EXEMPT,4.225,10.85,100000,,False,https://dor.mo.gov/taxation/business/tax-types/sales-use/
+MT,Montana,EXEMPT,EXEMPT,0.0,0.0,,,False,https://mtrevenue.gov/
+NE,Nebraska,EXEMPT,EXEMPT,5.5,7.5,100000,200,False,https://revenue.nebraska.gov/businesses/sales-and-use-tax
+NV,Nevada,EXEMPT,EXEMPT,6.85,8.375,100000,200,False,https://tax.nv.gov/tax-types/sales-tax-use-tax/
+NH,New Hampshire,EXEMPT,EXEMPT,0.0,0.0,,,False,https://www.revenue.nh.gov/
+NJ,New Jersey,EXEMPT,EXEMPT,6.625,6.625,100000,200,False,https://www.nj.gov/treasury/taxation/su_over.shtml
+NM,New Mexico,TAXABLE,TAXABLE,4.875,9.3125,100000,,False,https://www.tax.newmexico.gov/businesses/gross-receipts-overview/
+NY,New York,TAXABLE,TAXABLE,4.0,8.875,500000,100,False,https://www.tax.ny.gov/bus/st/stidx.htm
+NC,North Carolina,EXEMPT,EXEMPT,4.75,7.5,100000,,False,https://www.ncdor.gov/taxes-forms/sales-and-use-tax
+ND,North Dakota,EXEMPT,EXEMPT,5.0,8.5,100000,,False,https://www.tax.nd.gov/business/sales-and-use-tax
+OH,Ohio,TAXABLE,EXEMPT,5.75,8.0,100000,200,False,https://tax.ohio.gov/business/ohio-business-taxes/sales-and-use/sales-and-use-tax
+OK,Oklahoma,EXEMPT,EXEMPT,4.5,11.5,100000,,False,https://oklahoma.gov/tax/businesses/sales-and-use-tax.html
+OR,Oregon,EXEMPT,EXEMPT,0.0,0.0,,,False,https://www.oregon.gov/dor/pages/index.aspx
+PA,Pennsylvania,TAXABLE,TAXABLE,6.0,8.0,100000,,False,https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/sales-use-and-hotel-occupancy-tax.html
+RI,Rhode Island,TAXABLE,TAXABLE,7.0,7.0,100000,200,False,https://tax.ri.gov/tax-sections/sales-excise-taxes
+SC,South Carolina,TAXABLE,TAXABLE,6.0,9.0,100000,,False,https://dor.sc.gov/tax/sales
+SD,South Dakota,TAXABLE,TAXABLE,4.2,6.2,100000,,False,https://dor.sd.gov/businesses/taxes/sales-use-tax/
+TN,Tennessee,TAXABLE,TAXABLE,7.0,9.75,100000,,False,https://www.tn.gov/revenue/taxes/sales-and-use-tax.html
+TX,Texas,TAXABLE_DISCOUNTED,TAXABLE_DISCOUNTED,6.25,8.25,500000,,False,https://comptroller.texas.gov/taxes/sales/
+UT,Utah,TAXABLE,TAXABLE,4.85,9.05,100000,,False,https://tax.utah.gov/sales
+VT,Vermont,TAXABLE,TAXABLE,6.0,7.0,100000,200,False,https://tax.vermont.gov/business/sales-and-use-tax
+VA,Virginia,EXEMPT,EXEMPT,5.3,7.0,100000,200,False,https://www.tax.virginia.gov/retail-sales-and-use-tax
+WA,Washington,TAXABLE,TAXABLE,6.5,10.6,100000,,True,https://dor.wa.gov/taxes-rates/retail-sales-tax
+WV,West Virginia,TAXABLE,TAXABLE,6.0,7.0,100000,200,False,https://tax.wv.gov/Business/SalesAndUseTax/Pages/SalesAndUseTax.aspx
+WI,Wisconsin,EXEMPT,EXEMPT,5.0,7.9,100000,,False,https://www.revenue.wi.gov/Pages/Businesses/Sales-home.aspx
+WY,Wyoming,EXEMPT,EXEMPT,4.0,6.0,100000,,False,https://revenue.wyo.gov/divisions/excise
