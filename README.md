@@ -12,6 +12,14 @@ Open-source quick-reference matrix & sample CSV templates covering **all 51 US j
 
 > **Disclaimer:** Informational tax-estimation and nexus-screening reference only; not formal legal or CPA advice.
 
+
+## Zero-Config 1-Click Cloud Demo (Pre-Filled $120k / 10-Seat Team)
+
+| Path | Setup | What Runs Immediately | Cost | Direct Link |
+| :--- | :---: | :--- | :---: | :--- |
+| **1-Click Pre-Filled Demo (Apify Store)** | **0 sec** | Pre-filled `$120k` / 10-seat (3 CA + 7 OR) team — click **Start** for instant 2027 CA SB 122 tax shock delta & multi-state apportionment savings | **~$0.03/run** (covered ~160x by Apify's free `$5/mo` credit) | [Run Pre-Filled CA SB 122 Demo](https://apify.com/jintao/us-saas-sales-tax-nexus-mcp?utm_source=github&utm_medium=readme&utm_campaign=zero_config_sync) |
+| **Full 51-Jurisdiction Nexus / Standby MCP** | **Paste JSON/CSV or `/mcp`** | Audit up to 500 SaaS vendors or check economic nexus across all 50 US states + DC | **$0.005–$0.015/call** (Pay-Per-Event) | [Open Apify MCP Server](https://apify.com/jintao/us-saas-sales-tax-nexus-mcp?utm_source=github&utm_medium=readme&utm_campaign=zero_config_sync) |
+
 ## Free Local Starter Kit vs. Hosted Apify Cloud MCP (Pricing & Capabilities)
 
 | Capability | Free Open-Source Kit (This Repo) | Hosted Apify Cloud MCP (Pay-Per-Event) |
