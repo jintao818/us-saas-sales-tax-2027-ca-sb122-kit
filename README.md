@@ -1,5 +1,8 @@
 # 2027 US SaaS Sales Tax, Economic Nexus & CA SB 122 Seat Apportionment Kit
 
+> **Diagnostic-First Positioning (Free Sample Calculator -> Paid Full Remediation):** This MIT kit diagnoses 2027 CA SB 122 exposure on sample seat splits. For full-stack vendor auditing, offline 2027 SaaS/API migration kits (**$29**), or **48h async finance/workflow remediation ($149, zero calls)**, upgrade via [itch.io ($29 Pack)](https://jintaoauto.itch.io/api-sunset-2027-migration-pack?utm_source=github&utm_medium=readme&utm_campaign=diagnostic_paywall) or [Contra ($149 Async)](https://contra.com/w/w_wa_m1lqs6cs?utm_source=github&utm_medium=readme&utm_campaign=diagnostic_paywall).
+
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![MCP Server](https://img.shields.io/badge/MCP-Streamable%20HTTP-blue.svg)](https://apify.com/jintao/us-saas-sales-tax-nexus-mcp)
 [![Apify Store](https://img.shields.io/badge/Apify%20Store-Try%20Pre--Filled%20Demo-00A88F.svg)](https://apify.com/jintao/us-saas-sales-tax-nexus-mcp)
