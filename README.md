@@ -9,6 +9,8 @@
 [![Jurisdictions](https://img.shields.io/badge/US%20Jurisdictions-All%2051%20(50%20States%20%2B%20DC)-purple.svg)](data/us_saas_sales_tax_2027_summary.csv)
 [![Pricing](https://img.shields.io/badge/Pricing-%240.005%E2%80%93%240.015%2Fcall%20PPE-orange.svg)](https://apify.com/jintao/us-saas-sales-tax-nexus-mcp)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-jintao818-us-saas-sales-tax-2027-ca-sb122-kit-535595ab/badge.svg)](https://www.tensorblock.co/mcp/servers/github-jintao818-us-saas-sales-tax-2027-ca-sb122-kit-535595ab)
+
 Open-source quick-reference matrix & sample CSV templates covering **all 51 US jurisdictions (50 states + DC)** heading into 2027—including **California SB 122** (up to `10.25%` Los Angeles / `8.625%` San Francisco), **Colorado home-rule cities**, **Texas 80% taxable base**, **Illinois Chicago 11% PPLT**, **Maryland 3% HB 352**, and **NOMAD 0% states** (`DE`, `MT`, `NH`, `OR`).
 
 > **1-Click Pre-Filled Cloud Tryout (Zero Setup):** Open **[US SaaS Sales Tax Nexus MCP on Apify Store](https://apify.com/jintao/us-saas-sales-tax-nexus-mcp)** and click **Start** to run a live pre-filled CA SB 122 seat-apportionment & 51-state nexus audit in ~3 seconds. Pay-Per-Event only (`$0.005–$0.015/call`, zero monthly subscription).
